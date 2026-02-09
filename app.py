@@ -470,7 +470,7 @@ with tab3:
         ## 量化价值测算
         - **测算植入价值**: ¥{implant_value:,.0f}
         - **报价**: ¥{quote_price:,.0f}
-        - **报价/价值比**: {quote_price / implant_value:.2f if implant_value > 0 else "N/A"}
+            - **报价/价值比**: {f"{quote_price / implant_value:.2f}" if implant_value > 0 else "N/A"}
         
         ## 评估结论
         基于五维评估模型，该账号{'综合表现优秀，建议合作' if weighted_score >= 7.0 else '表现一般，需谨慎评估' if weighted_score >= 5.0 else '表现不佳，不建议合作'}。
